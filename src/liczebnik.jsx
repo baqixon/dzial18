@@ -1,0 +1,29 @@
+import { useState } from "react";
+import './liczebnik.css'
+export default function Counter() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div>
+      <h2
+        className={`counter ${
+          count > 0
+            ? "positive"
+            : count < 0
+            ? "negative"
+            : ""
+        }`}
+      >
+        {count}
+      </h2>
+
+      <button onClick={() => setCount(count + 1)}>
+        +1
+      </button>
+
+      <button onClick={() => setCount(count - 1)}>
+        -1
+      </button>
+    </div>
+  );
+}

@@ -1,0 +1,12 @@
+.counter {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.positive {
+  color: green;
+}
+
+.negative {
+  color: red;
+}

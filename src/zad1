@@ -1,0 +1,7 @@
+Pierwszy sposób jest poprawny,
+ponieważ w React style przyjmuje obiekt JavaScript.
+Drugi sposób jest błędny, ponieważ przekazuje styl 
+jako tekst, tak jak w zwykłym HTML.
+Używamy className zamiast class, ponieważ class 
+jest słowem zarezerwowanym w JavaScript.
+className działa w React tak samo jak class w HTML.
